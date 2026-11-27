@@ -1,0 +1,15 @@
+# Python 3.12. Direct dependencies only; pip resolves the rest.
+torch==2.12.1
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.18.0
+scikit-learn==1.9.0
+pymc==6.0.1
+arviz==1.2.0
+xarray==2026.4.0
+ucimlrepo==0.0.7
+folktables==0.0.12
+matplotlib==3.10.7
+plotly
+pillow
+jupyterlab

@@ -1,0 +1,15 @@
+dataset,method,seconds
+diabetes130,map,0.2
+diabetes130,ensemble,3.5
+diabetes130,mc_dropout,0.3
+diabetes130,mfvi,1.6
+diabetes130,laplace,0.2
+diabetes130,swag,2.8
+diabetes130,evidential,0.7
+support2,map,0.2
+support2,ensemble,3.3
+support2,mc_dropout,0.3
+support2,mfvi,1.6
+support2,laplace,0.2
+support2,swag,2.7
+support2,evidential,0.7

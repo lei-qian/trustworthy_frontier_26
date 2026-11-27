@@ -1,0 +1,5 @@
+dataset,split,target,coverage,set_size
+diabetes130,test,0.9,0.887,1.094
+diabetes130,shift,0.9,0.8705,1.0795
+support2,test,0.9,0.904,1.1546666666666667
+support2,shift,0.9,0.8733333333333333,1.2453333333333334

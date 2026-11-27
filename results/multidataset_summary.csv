@@ -1,0 +1,15 @@
+dataset,method,aurc,ece,epi_ratio,ref_mean_coverage
+diabetes130,ensemble,0.082,0.042,5.896,0.866
+diabetes130,evidential,0.075,0.048,5.203,0.993
+diabetes130,laplace,0.096,0.071,0.345,0.195
+diabetes130,map,0.097,0.072,0.0,
+diabetes130,mc_dropout,0.073,0.018,1.102,0.959
+diabetes130,mfvi,0.061,0.012,0.658,0.979
+diabetes130,swag,0.081,0.039,0.557,0.551
+support2,ensemble,0.036,0.029,2.175,0.754
+support2,evidential,0.093,0.046,1.652,0.864
+support2,laplace,0.057,0.095,0.096,0.139
+support2,map,0.058,0.098,0.0,
+support2,mc_dropout,0.032,0.022,0.651,0.926
+support2,mfvi,0.033,0.016,0.469,0.801
+support2,swag,0.044,0.064,0.18,0.311

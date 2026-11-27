@@ -1,0 +1,107 @@
+{
+ "baseline": {
+  "threads_idle": 1,
+  "map": {
+   "us": 150.4,
+   "dP_W": 2.86,
+   "uJ": 429.5,
+   "threads": 6
+  },
+  "mc_dropout50": {
+   "us": 246.4,
+   "dP_W": 2.22,
+   "uJ": 546.4,
+   "threads": 6
+  },
+  "ensemble20": {
+   "us": 155.7,
+   "dP_W": 0.74,
+   "uJ": 115.6,
+   "threads": 6
+  }
+ },
+ "contiguous": {
+  "threads_idle": 1,
+  "map": {
+   "us": 36.3,
+   "dP_W": 0.73,
+   "uJ": 26.4,
+   "threads": 1
+  },
+  "mc_dropout50": {
+   "us": 122.1,
+   "dP_W": 0.9,
+   "uJ": 109.4,
+   "threads": 1
+  },
+  "ensemble20": {
+   "us": 161.1,
+   "dP_W": 0.94,
+   "uJ": 151.4,
+   "threads": 1
+  }
+ },
+ "omp1": {
+  "threads_idle": 1,
+  "map": {
+   "us": 143.8,
+   "dP_W": 0.82,
+   "uJ": 117.3,
+   "threads": 1
+  },
+  "mc_dropout50": {
+   "us": 222.7,
+   "dP_W": 0.87,
+   "uJ": 194.3,
+   "threads": 1
+  },
+  "ensemble20": {
+   "us": 162.1,
+   "dP_W": 0.95,
+   "uJ": 153.8,
+   "threads": 1
+  }
+ },
+ "passive": {
+  "threads_idle": 1,
+  "map": {
+   "us": 181.4,
+   "dP_W": 0.96,
+   "uJ": 174.3,
+   "threads": 6
+  },
+  "mc_dropout50": {
+   "us": 262.8,
+   "dP_W": 0.97,
+   "uJ": 254.4,
+   "threads": 6
+  },
+  "ensemble20": {
+   "us": 164.1,
+   "dP_W": 0.9,
+   "uJ": 148.4,
+   "threads": 6
+  }
+ },
+ "omp1+contiguous": {
+  "threads_idle": 1,
+  "map": {
+   "us": 35.6,
+   "dP_W": 0.7,
+   "uJ": 24.8,
+   "threads": 1
+  },
+  "mc_dropout50": {
+   "us": 124.0,
+   "dP_W": 0.87,
+   "uJ": 107.6,
+   "threads": 1
+  },
+  "ensemble20": {
+   "us": 162.0,
+   "dP_W": 0.95,
+   "uJ": 153.1,
+   "threads": 1
+  }
+ }
+}
